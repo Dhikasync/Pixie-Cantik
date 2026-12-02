@@ -39,12 +39,10 @@ export default function Hero() {
               <div key={stat.label}>
                 <dt className="font-heading text-3xl">
                   <span lang="en">{`${stat.value} ${stat.label}`}</span>
-                  <span aria-hidden="true">*</span>
                 </dt>
               </div>
             ))}
           </dl>
-          <p className="mt-2 text-xs text-text-muted">{hero.footnote}</p>
         </div>
 
         <img

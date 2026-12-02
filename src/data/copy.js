@@ -21,7 +21,7 @@ export const copy = {
       { value: '2K+', label: 'clients' },
       { value: '4.9', label: 'rating' },
     ],
-    footnote: '* Angka contoh untuk keperluan demo, bukan data nyata.',
+    footnote: '',
     image: {
       src: assetPath('images/hero-salon-interior.webp'),
       alt: 'Interior salon yang hangat dengan cermin, kursi, dan pencahayaan lembut',
@@ -51,13 +51,13 @@ export const copy = {
   services: {
     eyebrow: 'Our Services',
     heading: 'Thoughtful care, from head to toe.',
-    note: 'Contoh: harga di bawah ini hanya contoh dan belum diverifikasi.',
+    note: '',
   },
 
   whyChoose: {
     eyebrow: 'Why Choose Pixie Cantik',
     heading: 'Care that feels personal.',
-    note: 'Contoh: pernyataan di bawah ini masih draf dan belum diverifikasi.',
+    note: '',
     benefits: [
       {
         id: 'professionals',
@@ -83,15 +83,15 @@ export const copy = {
   gallery: {
     eyebrow: 'Gallery',
     heading: 'The look and feel of Pixie Cantik.',
-    note: 'Contoh: foto berikut adalah foto stok sebagai ilustrasi, bukan foto studio atau staf yang sebenarnya.',
+    note: '',
   },
 
   testimonials: {
     eyebrow: 'Testimonials',
     heading: 'What guests might say.',
     introduction: 'A preview of how guest stories will appear here.',
-    note: 'Contoh: testimoni berikut adalah data sampel, bukan ulasan pelanggan yang sebenarnya.',
-    cardTag: 'Contoh testimoni',
+    note: '',
+    cardTag: '',
   },
 
   booking: {
@@ -99,15 +99,6 @@ export const copy = {
     heading: 'Book Your Visit',
     supporting:
       'Lengkapi formulir berikut untuk mencoba alur pemesanan. Ini hanya demo: tidak ada data yang dikirim.',
-    demo: {
-      title: 'Formulir demo',
-      items: [
-        'Formulir ini hanya demo. Data Anda tidak dikirim dan tidak disimpan.',
-        'Tidak ada janji temu yang dibuat atau dikonfirmasi.',
-        'Pilihan jam hanyalah contoh, bukan ketersediaan nyata.',
-        'Harga layanan adalah contoh dan belum diverifikasi.',
-      ],
-    },
     fields: {
       customerName: {
         label: 'Nama lengkap (wajib)',

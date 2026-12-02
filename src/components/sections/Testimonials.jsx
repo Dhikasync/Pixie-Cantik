@@ -29,9 +29,11 @@ export default function Testimonials() {
               key={testimonial.id}
               className="flex h-full flex-col rounded-xl border border-border-input bg-surface p-8"
             >
-              <span className="w-fit rounded border border-border-input px-2 py-1 text-xs text-text-muted">
-                {content.cardTag}
-              </span>
+              {content.cardTag && (
+                <span className="w-fit rounded border border-border-input px-2 py-1 text-xs text-text-muted">
+                  {content.cardTag}
+                </span>
+              )}
               <blockquote lang="en" className="mt-5 flex-1 font-heading text-xl leading-relaxed">
                 “{testimonial.quote}”
               </blockquote>

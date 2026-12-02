@@ -1,5 +1,4 @@
 import { useRef, useState } from 'react'
-import { Info } from 'lucide-react'
 import { copy } from '../../data/copy'
 import { serviceIds, services } from '../../data/services'
 import { timeSlots } from '../../data/timeSlots'
@@ -98,24 +97,7 @@ export default function Booking() {
         </div>
 
         <div className="mt-10 grid gap-8 lg:grid-cols-[minmax(0,1fr)_320px]">
-          <aside className="order-first rounded-xl border border-border-input bg-surface-soft p-6 lg:order-2">
-            <div className="flex items-center gap-2">
-              <Info size={18} aria-hidden="true" className="text-accent-dark" />
-              <h3 className="font-heading text-xl">{booking.demo.title}</h3>
-            </div>
-            <ul className="mt-4 space-y-2 text-sm text-text-muted">
-              {booking.demo.items.map((item) => (
-                <li key={item} className="flex gap-2">
-                  <span aria-hidden="true" className="text-accent-dark">
-                    •
-                  </span>
-                  {item}
-                </li>
-              ))}
-            </ul>
-          </aside>
-
-          <div className="lg:order-1">
+            <div className="lg:order-1">
             {status === 'invalid' && (
               <p
                 role="alert"
