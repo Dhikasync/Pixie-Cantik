@@ -23,7 +23,7 @@ must not be overridden by general framework examples.
 - All copy and content data come from `06`; do not invent new strings.
 - English for brand/marketing; Indonesian for functional text; set `lang` attributes accordingly.
 - Every unverified claim, price, testimonial, and stock photo must carry its marker from `02 §9`.
-- The Contact link stays hidden in navbar and footer; no address, phone, map, or social links.
+- The Contact link is currently enabled for launch prep (data flags in `navigation.js`); the section itself still contains neutral text only — no address, phone, map, or social links.
 - Booking is frontend-only: no network request, no persistence, never claim a confirmed appointment.
 - Phone validation rules are canonical in `01 §9`; do not diverge.
 

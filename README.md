@@ -43,6 +43,7 @@ Dokumen perencanaan ada di `.opencode/skills/Pixie cantik requirement/`
 
 ## Sebelum peluncuran nyata
 
-Ganti semua konten contoh dengan data terverifikasi, ganti foto placeholder
-dengan foto final + lisensi yang diperiksa ulang, hapus `noindex`, dan
-aktifkan tautan Contact bila detail kontak sudah tersedia.
+Tag `noindex` sudah dihapus dan tautan Contact sudah diaktifkan sebagai
+bagian dari persiapan peluncuran. Bagian Contact masih berisi teks netral
+karena belum ada detail kontak terverifikasi. Ganti semua konten contoh
+dengan data terverifikasi dan periksa ulang lisensi foto sebelum publikasi.
