@@ -151,6 +151,11 @@ export const copy = {
     eyebrow: 'Contact',
     heading: 'Get in Touch',
     body: 'Detail kontak dan lokasi akan ditambahkan di sini.',
+    channels: [
+      { id: 'whatsapp', label: 'WhatsApp', href: 'https://wa.me/6281234567890' },
+      { id: 'instagram', label: 'Instagram', href: 'https://www.instagram.com/pixiecantik/' },
+      { id: 'email', label: 'Email', href: 'mailto:hello@pixiecantik.id' },
+    ],
   },
 
   footer: {
