@@ -1,0 +1,42 @@
+import { copy } from '../../data/copy'
+import { footerLinks, primaryLink } from '../../data/navigation'
+
+const currentYear = new Date().getFullYear()
+
+export default function Footer() {
+  return (
+    <footer className="bg-text text-text-inverse">
+      <div className="mx-auto grid max-w-7xl gap-10 px-5 py-14 md:grid-cols-[1fr_auto] md:px-8">
+        <div>
+          <p className="font-heading text-2xl font-semibold">Pixie Cantik</p>
+          <p lang="en" className="mt-2 max-w-md text-sm text-text-inverse-muted">
+            {copy.footer.positioning}
+          </p>
+        </div>
+
+        <nav aria-label={copy.footerNavLabel}>
+          <ul className="flex flex-wrap gap-x-6 gap-y-3">
+            {[...footerLinks, primaryLink].map((item) => (
+              <li key={item.id}>
+                <a
+                  href={item.href}
+                  lang="en"
+                  className="text-sm text-text-inverse-muted underline-offset-4 hover:text-text-inverse hover:underline focus-visible:outline-text-inverse"
+                >
+                  {item.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      </div>
+
+      <div className="border-t border-text-inverse-muted/30">
+        <div className="mx-auto max-w-7xl px-5 py-8 text-sm text-text-inverse-muted md:px-8">
+          <p>{copy.footer.copyright(currentYear)}</p>
+          <p className="mt-2 max-w-3xl">{copy.footer.notice}</p>
+        </div>
+      </div>
+    </footer>
+  )
+}
