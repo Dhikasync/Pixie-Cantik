@@ -13,7 +13,7 @@ export default function Footer() {
             <img
               src={assetPath('images/logo-pixie-cantik.png')}
               alt="Pixie Cantik"
-              className="h-16 w-auto rounded-md bg-text-inverse px-3 py-2"
+              className="h-32 w-auto rounded-md bg-text-inverse px-3 py-2"
             />
           </p>
           <p lang="en" className="mt-2 max-w-md text-sm text-text-inverse-muted">
