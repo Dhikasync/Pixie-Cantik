@@ -1,4 +1,5 @@
 import { copy } from '../../data/copy'
+import { assetPath } from '../../utils/assets'
 import { footerLinks, primaryLink } from '../../data/navigation'
 
 const currentYear = new Date().getFullYear()
@@ -8,7 +9,13 @@ export default function Footer() {
     <footer className="bg-text text-text-inverse">
       <div className="mx-auto grid max-w-7xl gap-10 px-5 py-14 md:grid-cols-[1fr_auto] md:px-8">
         <div>
-          <p className="font-heading text-2xl font-semibold">Pixie Cantik</p>
+          <p className="font-heading text-2xl font-semibold">
+            <img
+              src={assetPath('images/logo 1.png')}
+              alt="Pixie Cantik"
+              className="h-8 w-auto"
+            />
+          </p>
           <p lang="en" className="mt-2 max-w-md text-sm text-text-inverse-muted">
             {copy.footer.positioning}
           </p>
