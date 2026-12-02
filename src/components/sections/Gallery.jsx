@@ -9,7 +9,7 @@ export default function Gallery() {
     <section
       id="gallery"
       aria-labelledby="gallery-heading"
-      className="bg-surface-soft py-20 md:py-28"
+      className="bg-surface-soft py-14 md:py-24"
     >
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <SectionHeading
@@ -28,11 +28,7 @@ export default function Gallery() {
               height={item.height}
               loading="lazy"
               decoding="async"
-              className={`w-full rounded-lg object-cover ${
-                item.id === 'gallery-1' || item.id === 'gallery-4'
-                  ? 'aspect-[3/4]'
-                  : 'aspect-[4/3]'
-              }`}
+              className="aspect-[4/3] w-full rounded-lg object-cover"
             />
           ))}
         </div>

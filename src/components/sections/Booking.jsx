@@ -81,7 +81,7 @@ export default function Booking() {
   }
 
   return (
-    <section id="booking" aria-labelledby="booking-heading" className="py-20 md:py-28">
+    <section id="booking" aria-labelledby="booking-heading" className="py-14 md:py-24">
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <div className="max-w-2xl">
           <p

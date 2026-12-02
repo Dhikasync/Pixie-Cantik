@@ -3,7 +3,7 @@ import { assetPath } from '../utils/assets'
 /**
  * Canonical service list. Cards and the booking select both read from here.
  * Prices are fictional sample content (see 06 §7).
- * @typedef {{ id: string, name: string, description: string, price: number, priceLabel: string, image: { src: string, alt: string, width: number, height: number } }} Service
+ * @typedef {{ id: string, name: string, description: string, price: number, priceLabel: string, recommended?: boolean, image: { src: string, alt: string, width: number, height: number } }} Service
  * @type {Service[]}
  */
 export const services = [
@@ -13,6 +13,7 @@ export const services = [
     description: 'Haircut and styling',
     price: 75000,
     priceLabel: 'Rp75.000',
+    recommended: true,
     image: {
       src: assetPath('images/service-hair-styling.webp'),
       alt: 'Tangan penata rambut menyisir rambut panjang',

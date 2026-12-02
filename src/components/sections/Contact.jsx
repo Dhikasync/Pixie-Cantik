@@ -7,7 +7,7 @@ export default function Contact() {
     <section
       id="contact"
       aria-labelledby="contact-heading"
-      className="border-t border-border bg-surface-soft py-20 md:py-28"
+      className="border-t border-border bg-surface-soft py-14 md:py-24"
     >
       <div className="mx-auto max-w-2xl px-5 text-center md:px-8">
         <p

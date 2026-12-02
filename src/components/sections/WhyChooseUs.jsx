@@ -8,7 +8,7 @@ export default function WhyChooseUs() {
   const { whyChoose } = copy
 
   return (
-    <section id="why-choose" aria-labelledby="why-choose-heading" className="py-20 md:py-28">
+    <section id="why-choose" aria-labelledby="why-choose-heading" className="py-14 md:py-24">
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <SectionHeading
           id="why-choose-heading"
@@ -22,7 +22,7 @@ export default function WhyChooseUs() {
             return (
               <article
                 key={benefit.id}
-                className="rounded-xl border border-border bg-surface p-8"
+                className="rounded-xl border border-border bg-surface texture-grain p-8 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
               >
                 <Icon size={26} aria-hidden="true" className="text-accent-dark" />
                 <h3 lang="en" className="mt-5 font-heading text-2xl">

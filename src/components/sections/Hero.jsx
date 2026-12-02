@@ -6,8 +6,8 @@ export default function Hero() {
 
   return (
     <section id="hero" aria-labelledby="hero-heading" className="overflow-hidden">
-      <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 py-16 md:px-8 lg:grid-cols-2 lg:gap-16 lg:py-24">
-        <div>
+      <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 py-12 md:px-8 lg:grid-cols-2 lg:gap-16 lg:py-20">
+        <div className="animate-fade-up">
           <p
             lang="en"
             className="text-xs font-medium uppercase tracking-[0.2em] text-accent-dark"
@@ -52,7 +52,8 @@ export default function Hero() {
           height={hero.image.height}
           loading="eager"
           fetchPriority="high"
-          className="aspect-[4/3] w-full rounded-xl object-cover"
+          className="aspect-[4/3] w-full rounded-xl object-cover animate-fade-up"
+          style={{ animationDelay: '150ms' }}
         />
       </div>
     </section>

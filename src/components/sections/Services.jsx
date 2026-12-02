@@ -10,7 +10,7 @@ export default function Services() {
     <section
       id="services"
       aria-labelledby="services-heading"
-      className="bg-surface-soft py-20 md:py-28"
+      className="bg-surface-soft py-14 md:py-24"
     >
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <SectionHeading
