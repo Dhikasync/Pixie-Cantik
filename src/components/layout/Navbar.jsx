@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
-import { Menu, Sparkles, X } from 'lucide-react'
+import { Menu, X } from 'lucide-react'
 import { copy } from '../../data/copy'
+import { assetPath } from '../../utils/assets'
 import { primaryLink, sectionLinks } from '../../data/navigation'
 import Button from '../ui/Button'
 
@@ -54,15 +55,12 @@ export default function Navbar() {
         aria-label={copy.navLabel}
         className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-4 md:px-8"
       >
-        <a
-          href="#top"
-          aria-label="Pixie Cantik"
-          className="flex items-center gap-2"
-        >
-          <Sparkles size={20} aria-hidden="true" className="text-accent-dark" />
-          <span className="font-heading text-2xl font-semibold leading-none">
-            Pixie Cantik
-          </span>
+        <a href="#top" aria-label="Pixie Cantik">
+          <img
+            src={assetPath('images/logo-pixie-cantik.png')}
+            alt="Pixie Cantik"
+            className="h-10 w-auto"
+          />
         </a>
 
         <div className="hidden items-center gap-8 lg:flex">
