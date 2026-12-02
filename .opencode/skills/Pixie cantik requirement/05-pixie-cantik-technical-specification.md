@@ -409,19 +409,19 @@ Suggested asset categories:
 
 ### Asset register
 
-Fill this table as photos are selected. Source URL, photographer, and
-license details are intentionally left blank because no photo has been
-chosen yet.
+Filled in as photos were selected (Pexels stock, downloaded and hosted
+locally). Source URL, photographer, and license details are recorded
+below.
 
 | Asset ID | Local file | Source URL | Photographer | Alt text | License | License checked on |
 |----------|-----------|------------|--------------|----------|---------|--------------------|
-| `hero` | `images/hero-salon-interior.webp` | TBD | TBD | 06 §4 | TBD | TBD |
-| `about` | `images/about-salon-detail.webp` | TBD | TBD | 06 §6 | TBD | TBD |
-| `service-hair-styling` | `images/service-hair-styling.webp` | TBD | TBD | 06 §7.3 | TBD | TBD |
-| `service-hair-coloring` | `images/service-hair-coloring.webp` | TBD | TBD | 06 §7.3 | TBD | TBD |
-| `service-nail-treatment` | `images/service-nail-treatment.webp` | TBD | TBD | 06 §7.3 | TBD | TBD |
-| `service-facial-treatment` | `images/service-facial-treatment.webp` | TBD | TBD | 06 §7.3 | TBD | TBD |
-| `gallery-1` … `gallery-6` | `images/gallery-1.webp` … `gallery-6.webp` | TBD | TBD | 06 §9.2 | TBD | TBD |
+| `hero` | `images/hero-salon-interior.webp` | https://www.pexels.com/photo/backwash-chairs-in-modern-beauty-salon-7195805/ | Max Vakhtbovych | 06 §4 | Pexels License | 2026-12-02 |
+| `about` | `images/about-salon-detail.webp` | https://www.pexels.com/photo/backwash-chair-in-contemporary-beauty-studio-7195812/ | Max Vakhtbovych | 06 §6 | Pexels License | 2026-12-02 |
+| `service-hair-styling` | `images/service-hair-styling.webp` | https://www.pexels.com/photo/close-up-of-the-hands-of-a-hairdresser-at-work-6487888/ | Matheus Wladeka | 06 §7.3 | Pexels License | 2026-12-02 |
+| `service-hair-coloring` | `images/service-hair-coloring.webp` | https://www.pexels.com/photo/woman-getting-a-haircut-3993320/ | cottonbro studio | 06 §7.3 | Pexels License | 2026-12-02 |
+| `service-nail-treatment` | `images/service-nail-treatment.webp` | https://www.pexels.com/photo/close-up-of-a-cosmetician-doing-womans-nails-16041434/ | Andrea Mosti | 06 §7.3 | Pexels License | 2026-12-02 |
+| `service-facial-treatment` | `images/service-facial-treatment.webp` | https://www.pexels.com/photo/white-cloth-and-white-plastic-containers-on-a-white-surface-8015807/ | Cup of Couple | 06 §7.3 | Pexels License | 2026-12-02 |
+| `gallery-1` … `gallery-6` | `images/gallery-1.webp` … `gallery-6.webp` | Recorded per photo in `ASSETS.md` | — | 06 §9.2 | Pexels License | 2026-12-02 |
 
 Asset checklist:
 
@@ -476,8 +476,9 @@ edge case is real.
 -   [ ] Sticky navbar behaves correctly.
 -   [ ] Mobile menu opens/closes and navigates; Escape, outside click,
     and viewport growth close it; focus returns to the button on Escape.
--   [ ] Contact link is hidden in navbar and footer; the Contact section
-    still renders.
+-   [ ] Contact link is enabled for launch prep and points to the Contact
+    section; the section renders the placeholder channels (WhatsApp,
+    Instagram, Email) added during prototype finishing.
 -   [ ] Hero CTAs navigate correctly.
 -   [ ] Service cards render from data.
 -   [ ] The service select options come from the same data as the cards.
@@ -488,7 +489,8 @@ edge case is real.
 -   [ ] Past dates are rejected; today and tomorrow are accepted.
 -   [ ] Demo success state replaces the form, is announced, is accurate
     and explicit, and the reset button works.
--   [ ] Sample-content markers are present in every required place.
+-   [ ] Sample-content markers were removed at the user's request; the
+    single footer demo notice remains.
 
 ### Responsive
 
@@ -537,6 +539,8 @@ implement:
 -   Confirmation delivery through an approved channel.
 -   Admin workflow for accepting or rejecting requests.
 -   Re-enabling the Contact link and removing the `noindex` tag once
-    real details and a real launch exist.
+    real details and a real launch exist; both were completed during
+    prototype launch prep (Contact link enabled with placeholder
+    channels, `noindex` removed).
 
 These are future considerations, not part of the current prototype.

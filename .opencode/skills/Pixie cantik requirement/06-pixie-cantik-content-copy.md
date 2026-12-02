@@ -281,9 +281,10 @@ The success copy must never say "Booking confirmed" or equivalent.
 | Heading (H2) | en | Get in Touch |
 | Body | id | Detail kontak dan lokasi akan ditambahkan di sini. |
 
-No address, phone number, hours, social profile, map, or map
-placeholder. The section is not linked from the navbar or footer until
-real details exist.
+No address, hours, or map content. Placeholder contact channels
+(WhatsApp, Instagram, Email) are rendered from `copy.contact.channels`;
+the navbar/footer link stays enabled for launch prep and switches to
+verified details at real launch.
 
 ## 13. Footer
 
@@ -295,7 +296,8 @@ real details exist.
 | Copyright | id | © {tahun berjalan} Pixie Cantik (merek fiktif) |
 | Demo notice | id | Situs ini hanya prototipe demo. Pixie Cantik adalah merek fiktif; layanan, harga, statistik, dan testimoni hanyalah contoh. Foto adalah foto stok sebagai ilustrasi. |
 
-No social links and no contact details.
+No social links; a placeholder WhatsApp contact line is rendered in the
+footer (see the Footer implementation) pending verified details.
 
 ## 14. Sample-content markers
 
@@ -322,4 +324,4 @@ Pattern definition and visual style: 02 §9. Wording:
 | Testimonials | Sample | Section note + card tag | Replace with genuine, permitted reviews or remove |
 | Photos | Stock illustration | Section note (Gallery) + footer notice | Replace with final photography; re-check licenses |
 | Booking time slots | Sample | Label "Jam (contoh)" + helper text | Replace with real availability rules |
-| Contact details | Not supplied | Neutral text only | Add verified details; re-enable the Contact link |
+| Contact details | Placeholder channels supplied | Neutral text + placeholder channels; footer placeholder WhatsApp | Replace with verified details; re-enable the Contact link |

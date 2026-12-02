@@ -307,8 +307,9 @@ The value is kept exactly as the user typed it. Normalizing to a
 -   Both hero CTAs navigate to their intended sections.
 -   Booking validation behaves as specified, including the phone, time
     slot, date, and notes rules.
--   No placeholder content is presented as verified fact, and all
-    placeholders carry the marker pattern.
+-   No placeholder content is presented as verified fact; section-level
+    sample-content markers were removed at the user's request, with the
+    single footer demo notice retained.
 -   Language rules and `lang` attributes are applied consistently.
 -   The codebase is structured for straightforward future changes.
 
@@ -333,11 +334,12 @@ The value is kept exactly as the user typed it. Normalizing to a
 -   **Imagery:** royalty-free stock photos (for example Unsplash),
     downloaded and hosted locally.
 -   **Fonts:** Cormorant Garamond (headings) + DM Sans (body/UI).
--   **Contact navigation:** the "Contact" link is hidden from the navbar
-    and footer until real contact details exist. The Contact section
-    remains in the page with neutral text only. Re-enable the link when
-    verified details are supplied.
--   **Footer:** no social links, not even placeholder ones.
+-   **Contact navigation:** the "Contact" link is enabled for launch prep
+    and points to a Contact section holding placeholder channels (see
+    `copy.contact.channels`: WhatsApp, Instagram, Email). Re-enable to
+    verified details when they exist.
+-   **Footer:** no social links; a placeholder WhatsApp line was added
+    during launch prep and must be replaced with verified details.
 
 ### Open before public launch
 
