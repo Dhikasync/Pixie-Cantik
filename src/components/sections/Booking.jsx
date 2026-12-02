@@ -295,7 +295,7 @@ export default function Booking() {
                   </p>
                 </FormField>
 
-                <div className="sm:col-span-2">
+                <div>
                   <Button type="submit" className="w-full sm:w-auto">
                     {booking.submit}
                   </Button>
