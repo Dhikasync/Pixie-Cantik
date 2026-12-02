@@ -12,6 +12,15 @@ export default function Footer() {
           <p lang="en" className="mt-2 max-w-md text-sm text-text-inverse-muted">
             {copy.footer.positioning}
           </p>
+          <p className="mt-4 text-sm text-text-inverse-muted">
+            WhatsApp:{' '}
+            <a
+              href="https://wa.me/6281234567890"
+              className="underline underline-offset-4 hover:text-text-inverse"
+            >
+              +62 812 3456 7890
+            </a>
+          </p>
         </div>
 
         <nav aria-label={copy.footerNavLabel}>
