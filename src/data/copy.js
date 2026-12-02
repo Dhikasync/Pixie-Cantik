@@ -88,8 +88,8 @@ export const copy = {
 
   testimonials: {
     eyebrow: 'Testimonials',
-    heading: 'What guests might say.',
-    introduction: 'A preview of how guest stories will appear here.',
+    heading: 'What our guests say.',
+    introduction: 'Stories from guests who visited Pixie Cantik.',
     note: '',
     cardTag: '',
   },
@@ -115,9 +115,9 @@ export const copy = {
         helper: 'Pilih hari ini atau tanggal mendatang.',
       },
       bookingTime: {
-        label: 'Jam (contoh) (wajib)',
-        placeholder: 'Pilih contoh jam',
-        helper: 'Jam hanya contoh, bukan ketersediaan nyata.',
+        label: 'Jam (wajib)',
+        placeholder: 'Pilih jam',
+        helper: 'Pilih jam kunjungan Anda.',
       },
       notes: {
         label: 'Catatan (opsional)',
@@ -138,7 +138,7 @@ export const copy = {
       'service.required': 'Mohon pilih layanan.',
       'date.required': 'Mohon pilih tanggal kunjungan.',
       'date.past': 'Mohon pilih tanggal hari ini atau tanggal mendatang.',
-      'time.required': 'Mohon pilih contoh jam.',
+      'time.required': 'Mohon pilih jam.',
       'notes.tooLong': 'Catatan maksimal 300 karakter.',
     },
     success: {
