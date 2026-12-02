@@ -57,9 +57,9 @@ export default function Navbar() {
       >
         <a href="#top" aria-label="Pixie Cantik">
           <img
-            src={assetPath('images/logo 1.png')}
+            src={assetPath('images/logo-pixie-cantik-horizontal.png')}
             alt="Pixie Cantik"
-            className="h-16 w-auto"
+            className="h-10 w-auto"
           />
         </a>
 
