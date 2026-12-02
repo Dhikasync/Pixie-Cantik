@@ -2,7 +2,9 @@
 
 Prototipe landing page satu halaman untuk merek salon fiktif **Pixie Cantik**.
 Frontend-only: tidak ada backend, database, atau pengiriman data. Seluruh
-harga, statistik, testimoni, dan foto adalah contoh dan ditandai di halaman.
+harga, statistik, dan testimoni adalah contoh dan ditandai di halaman.
+Foto adalah stok Pexels yang disimpan lokal sebagai ilustrasi; detail
+sumber dan lisensi ada di `ASSETS.md`.
 
 ## Menjalankan
 

@@ -30,5 +30,5 @@ must not be overridden by general framework examples.
 ## Current implementation
 
 See `README.md` for scripts and `ASSETS.md` for the image register. Images in
-`public/images/` are generated placeholders and must be replaced with
-licensed photography before any public launch.
+`public/images/` are locally hosted Pexels stock photos used as illustrations;
+re-check their license terms before any public launch.
